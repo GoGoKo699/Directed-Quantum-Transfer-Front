@@ -79,3 +79,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 **M30** · Distinguish limiting unity from exact finite-time transfer.
 
 [Return to the result](../README.md)
+
+## When the sites have different decay limits
+
+Keep the sum of the reciprocal caps fixed. Why does redistributing them change the launch time needed for a given early success probability? Compare the linear and quadratic terms after conjugating the drift.
+
+[Work through the argument](../science/unequal-rates.md) · [Check a finite case](../verification/check_unequal_rates.py)

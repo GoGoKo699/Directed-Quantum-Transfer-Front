@@ -8,3 +8,9 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## When the sites have different decay limits
+
+[Result, assumptions and limitations](science/unequal-rates.md) · [Worked question](learning/README.md) · [Finite check](verification/check_unequal_rates.py)
+
+Keep the sum of the reciprocal caps fixed. Why does redistributing them change the launch time needed for a given early success probability? Compare the linear and quadratic terms after conjugating the drift.
