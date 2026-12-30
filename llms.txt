@@ -1,0 +1,10 @@
+# How fast can a passive one-way chain transfer a quantum state?
+
+> At a deadline n+x√n measured in amplitude damping times, the optimal transmissivity of an n-link passive directed path converges to exp[−min(x,0)²].
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How can a timed chain saturate the propagation bound?
+- [Learning route](learning/README.md) — Where does a lost excitation go?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
