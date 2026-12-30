@@ -16,6 +16,10 @@ With n directed nearest-neighbor links and local amplitude decay rates at most o
 
 The sender and receiver are internal oscillator modes. Each neighboring pair shares a programmed vacuum loss port. The profile travels by coherent hopping while the two local contributions to each port cancel. A change of coordinates quantifies the loss when the profile must move faster. The time budget includes the launch and the capture.
 
+## When the sites have different decay limits
+
+For calibrated local rate caps bounded away from zero and infinity, the average reciprocal rate sets the propagation time per link. The root mean square of those reciprocals sets the width of the arrival front. Fixing the average leaves room to vary the width. [Proof and example](science/unequal-rates.md)
+
 ## Explore the result
 
 Read the [model and proof](science/result.md) or follow the [30 learning milestones](learning/README.md). Run `python3 verification/check.py` with NumPy and SciPy for the [finite checks](verification/check.py).
