@@ -20,6 +20,19 @@ The sender and receiver are internal oscillator modes. Each neighboring pair sha
 
 For calibrated local rate caps bounded away from zero and infinity, the average reciprocal rate sets the propagation time per link. The root mean square of those reciprocals sets the width of the arrival front. Fixing the average leaves room to vary the width. [Proof and example](science/unequal-rates.md)
 
+## If the channel can hold only half an excitation
+
+At a deadline where the uncapped chain can deliver half the excitation, a
+half-population cap reduces the limiting optimum to **one quarter**.
+More generally, the cap multiplies the whole first arrival profile.
+
+[Quantum-Transfer-Staircase](https://github.com/GoGoKo699/Quantum-Transfer-Staircase)
+supplies the idea of separating the sender from the population in transit at
+an intermediate time. Here the weighted propagation bound controls how much
+of that population can arrive. A partial launch keeps the reserve on the same sender.
+
+[First-arrival theorem and construction](science/capped-front.md)
+
 ## Explore the result
 
 Read the [model and proof](science/result.md) or follow the [30 learning milestones](learning/README.md). Run `python3 verification/check.py` with NumPy and SciPy for the [finite checks](verification/check.py).

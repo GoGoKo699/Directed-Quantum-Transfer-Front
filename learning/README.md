@@ -8,6 +8,11 @@ Start with M. B. Plenio and P. L. Knight, [*The quantum jump approach to dissipa
 
 Between jumps the single-excitation amplitude evolves by a contraction. A jump removes the only excitation, so the squared final amplitude already includes the survival probability. Weighting sites by distance reveals how fast this amplitude can travel.
 
+For a chain with a population cap, focus on [§IV.A, equations (66)–(67)](https://arxiv.org/pdf/quant-ph/9702007v1#page=27).
+The sender can keep a reserve even when some of the traveling pulse is lost.
+Trace the unnormalized downstream amplitudes through the [partial launch](../science/capped-front.md).
+A population fraction of one half calls for an amplitude factor of one over the square root of two.
+
 The first 6 steps establish the objects needed to ask **where does a lost excitation go?** The remaining 24 develop the argument for **how can a timed chain saturate the propagation bound?** Each step uses the preceding conclusions. The last step tests where the result applies.
 
 ## Foundations
@@ -22,7 +27,7 @@ Use the reading above and the [problem statement](../README.md).
 
 **M04** · Remove on-site detunings by a rotating frame.
 
-**M05** · Use the dissipative part of the drift to bound propagator norm.
+**M05** · Use the dissipative part of the drift to bound propagator norm and the total interior occupation.
 
 **M06** · Compare the static path ceiling with the timed problem.
 
@@ -74,9 +79,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M28** · Undo the exponential weighting and square the receiver amplitude.
 
-**M29** · Check a finite physical trajectory without the change of coordinates.
+**M29** · Check a finite physical trajectory and the [partial launch](../verification/check_partial_launch.py) without exponential weights.
 
-**M30** · Distinguish limiting unity from exact finite-time transfer.
+**M30** · Distinguish limiting unity from finite-time transfer. Explain why the [first-arrival limit under a cap](../science/capped-front.md) can be strictly smaller than either separate ceiling.
 
 [Return to the result](../README.md)
 

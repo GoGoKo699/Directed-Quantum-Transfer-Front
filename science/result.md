@@ -122,3 +122,5 @@ The protocol requires n independently scheduled dissipative bonds with matched c
 [Cirac, Zoller, Kimble and Mabuchi](https://arxiv.org/abs/quant-ph/9611017) developed shaped emission and absorption in a traveling field. [Metelmann and Clerk](https://arxiv.org/abs/1502.07274) describe directionality from coherent and dissipative couplings. [Controlled XX transfer](https://arxiv.org/abs/2005.07819) concerns reciprocal spin dynamics. The proof here uses a strict directed path and a rate cap to compare a moving profile with all time-dependent passive drifts in this class.
 
 The [finite calculation](../verification/check.py) integrates the original drift directly. Its shorter guards, smaller width prefactor and truncated endpoint sums test feasible controls. At 512 links and time 512 it gives about 0.661 transmission, above the static ceiling of about 0.541. This example does not estimate an asymptotic convergence rate.
+
+For an instantaneous ceiling on the interior population, see the [first-arrival law and exact partial launch](capped-front.md).

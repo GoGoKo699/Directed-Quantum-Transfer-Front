@@ -14,3 +14,9 @@
 [Result, assumptions and limitations](science/unequal-rates.md) · [Worked question](learning/README.md) · [Finite check](verification/check_unequal_rates.py)
 
 Keep the sum of the reciprocal caps fixed. Why does redistributing them change the launch time needed for a given early success probability? Compare the linear and quadratic terms after conjugating the drift.
+
+## A limit on the population in transit
+
+[First-arrival law and proof](science/capped-front.md) · [Partial launch check](verification/check_partial_launch.py)
+
+At a fixed deadline offset in the square-root window, the cap on total interior population multiplies the limiting optimum. The reserve stays on the existing sender.
