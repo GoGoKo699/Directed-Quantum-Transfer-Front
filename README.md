@@ -16,6 +16,14 @@ With n directed nearest-neighbor links and local amplitude decay rates at most o
 
 The sender and receiver are internal oscillator modes. Each neighboring pair shares a programmed vacuum loss port. The profile travels by coherent hopping while the two local contributions to each port cancel. A change of coordinates quantifies the loss when the profile must move faster. The time budget includes the launch and the capture.
 
+## How slow may an individual site become?
+
+The Gaussian transfer front persists for arbitrary calibrated positive rate caps when no single reciprocal rate contributes a macroscopic fraction of the quadratic width.
+
+[Read the argument](science/slow-sites.md) · [Check the example](verification/check_slow_sites.py)
+
+Run `python3 verification/check_slow_sites.py` from the repository root.
+
 ## When the sites have different decay limits
 
 For calibrated local rate caps bounded away from zero and infinity, the average reciprocal rate sets the propagation time per link. The root mean square of those reciprocals sets the width of the arrival front. Fixing the average leaves room to vary the width. [Proof and example](science/unequal-rates.md)
