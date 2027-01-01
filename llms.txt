@@ -20,3 +20,6 @@ Keep the sum of the reciprocal caps fixed. Why does redistributing them change t
 [First-arrival law and proof](science/capped-front.md) · [Partial launch check](verification/check_partial_launch.py)
 
 At a fixed deadline offset in the square-root window, the cap on total interior population multiplies the limiting optimum. The reserve stays on the existing sender.
+
+The Gaussian transfer front persists for arbitrary calibrated positive rate caps when no single reciprocal rate contributes a macroscopic fraction of the quadratic width.
+https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/main/science/slow-sites.md
